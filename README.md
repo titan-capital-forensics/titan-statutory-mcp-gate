@@ -1,5 +1,6 @@
 # TITAN Statutory Gate (`com.titancapitalforensics/statutory-gate`)
 
+[![SWH](https://archive.softwareheritage.org/badge/origin/https://github.com/titan-capital-forensics/titan-statutory-mcp-gate/)](https://archive.softwareheritage.org/swh:1:snp:0d9aca73f8022b94805a90ede2053639b8de05ab)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17188/badge)](https://www.bestpractices.dev/projects/17188)
 [![CI & Security Analysis](https://github.com/titan-capital-forensics/titan-statutory-mcp-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/titan-capital-forensics/titan-statutory-mcp-gate/actions/workflows/ci.yml)
 [![REUSE 3.3](https://img.shields.io/badge/REUSE%203.3-compliant-brightgreen.svg)](https://github.com/titan-capital-forensics/titan-statutory-mcp-gate/actions/workflows/ci.yml)
