@@ -7,7 +7,7 @@
 Name:           python-%{srcname}
 Version:        1.0.1
 Release:        1%{?dist}
-Summary:        Stateless statutory applicability and Ed25519 workpaper MCP gate
+Summary:        Stateless statutory applicability and Ed25519 work-paper MCP gate
 
 License:        Apache-2.0
 URL:            https://titancapitalforensics.com/
@@ -25,7 +25,7 @@ BuildRequires:  python3-pytest
 %global _description %{expand:
 Stateless Model Context Protocol (MCP) diagnostic server providing US, EU,
 and UAE statutory applicability screening, schema readiness validation, and
-Ed25519 workpaper hash verification.}
+Ed25519 work-paper hash verification.}
 
 %description %_description
 
