@@ -31,3 +31,6 @@ Report vulnerabilities privately through either channel:
 - **Zero Secrets / Zero Credential Storage:** This package stores zero private keys, zero passwords, and zero session secrets. Only the public Ed25519 verification key is embedded.
 - **Strict Input Validation & Fail-Closed Design:** All numeric inputs reject `NaN`/`Infinity`/out-of-range values; string inputs enforce hard length bounds; remote probes enforce `https://` TLS transport exclusively.
 - **Standard Published Cryptography:** Uses RFC 8032 `Ed25519` and FIPS 180-4 `SHA-256` exclusively via the audited Python `cryptography` (OpenSSL/Rust) library and Python `hashlib`.
+
+## Response Scope
+As an independent open-source publisher, vulnerability triage and remediation are provided on a **best-effort basis with no contractual SLA**.
