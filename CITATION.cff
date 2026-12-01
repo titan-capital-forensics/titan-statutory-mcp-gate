@@ -14,6 +14,7 @@ authors:
   - family-names: "Ismail"
     given-names: "Shady"
     orcid: "https://orcid.org/0009-0005-3920-2333"
+doi: "10.5281/zenodo.24722215"
 version: "1.0.1"
 date-released: "2026-12-01"
 license: "Apache-2.0"
@@ -24,3 +25,9 @@ identifiers:
   - type: swh
     value: "swh:1:snp:0d9aca73f8022b94805a90ede2053639b8de05ab"
     description: "UNESCO / Inria Software Heritage permanent archival snapshot (ISO/IEC 18670:2025)"
+  - type: doi
+    value: "10.5281/zenodo.24722215"
+    description: "CERN Zenodo permanent software release DOI"
+  - type: doi
+    value: "10.5281/zenodo.24722214"
+    description: "CERN Zenodo concept DOI (always resolves to latest release)"
