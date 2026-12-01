@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: 2026 TITAN Capital Forensics LLC
+#
+# SPDX-License-Identifier: Apache-2.0
+
+cff-version: 1.2.0
+title: "TITAN Statutory MCP Gate"
+message: "If you reference this software in technical audits or research, please cite it using the metadata and Software Heritage SWHID below."
+type: software
+authors:
+  - name: "TITAN Capital Forensics LLC"
+    city: "Albuquerque"
+    country: "US"
+    website: "https://titancapitalforensics.com"
+  - family-names: "Ismail"
+    given-names: "Shady"
+    orcid: "https://orcid.org/0009-0005-3920-2333"
+version: "1.0.1"
+date-released: "2026-12-01"
+license: "Apache-2.0"
+repository-code: "https://github.com/titan-capital-forensics/titan-statutory-mcp-gate"
+url: "https://titancapitalforensics.com"
+abstract: "Stateless deterministic statutory applicability and Ed25519 cryptographic workpaper hash verification MCP server."
+identifiers:
+  - type: swh
+    value: "swh:1:snp:0d9aca73f8022b94805a90ede2053639b8de05ab"
+    description: "UNESCO / Inria Software Heritage permanent archival snapshot (ISO/IEC 18670:2025)"
