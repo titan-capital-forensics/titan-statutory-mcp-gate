@@ -32,3 +32,15 @@ All pull requests are automatically validated by GitHub Actions CI (`.github/wor
 
 - All contributions are licensed under the **Apache License 2.0** (`LICENSE`).
 - All contributors agree to abide by our [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Developer Certificate of Origin (DCO)
+
+All human-authored commits must include a `Signed-off-by` line (`git commit -s`) certifying compliance with the **Developer Certificate of Origin v1.1** (`https://developercertificate.org/`). Automated dependency bots (`dependabot[bot]`, `renovate[bot]`) are exempt.
+
+## Coding Standards & Governance References
+
+- Run `pytest -v -W error`, `ruff check src tests`, and `bandit -r src` locally before opening a Pull Request.
+- Every new file must include valid SPDX copyright and `Apache-2.0` license metadata (`FSFE REUSE 3.3`).
+- Governance & Maintainer Ladder: [GOVERNANCE.md](GOVERNANCE.md) · [MAINTAINERS.md](MAINTAINERS.md)
+- Independent Release Verification: [CUSTODIAN.md](CUSTODIAN.md)
+- Architecture & Security Assurance: [docs/ARCHITECTURE_AND_SECURITY_ASSURANCE.md](docs/ARCHITECTURE_AND_SECURITY_ASSURANCE.md)
