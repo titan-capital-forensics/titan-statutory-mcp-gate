@@ -6,6 +6,8 @@ SPDX-PackageDownloadLocation = "https://github.com/titan-capital-forensics/titan
 [[annotations]]
 path = [
     ".gitignore",
+    "tests/vectors/rfc8032_sha256_vectors.json",
+    "formal/FailClosedGate.cfg",
     ".mcp.json",
     "CHANGELOG.md",
     "CODE_OF_CONDUCT.md",
