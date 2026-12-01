@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"screen_cbam_applicability","arguments":{"cn_code":"72081000","mass_tonnes":75.0,"importer_country":"DE"}}}
