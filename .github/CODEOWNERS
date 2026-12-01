@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: 2026 TITAN Capital Forensics LLC
+# SPDX-License-Identifier: Apache-2.0
+#
+# Orthogonal ownership boundaries for titan-statutory-mcp-gate.
+# Branch protection does not block solo merges while bus_factor = 1;
+# CODEOWNERS enforcement activates upon onboarding an independent Co-Maintainer.
+
+# Core MCP implementation & CLI
+/src/                           @shady-ismail-titan
+
+# Automated test suite & fuzz harnesses
+/tests/                         @shady-ismail-titan
+/.clusterfuzzlite/              @shady-ismail-titan
+
+# Documentation, MCP skill metadata & governance
+/docs/                          @shady-ismail-titan
+/skills/                        @shady-ismail-titan
+/GOVERNANCE.md                  @shady-ismail-titan
+/MAINTAINERS.md                 @shady-ismail-titan
+/CUSTODIAN.md                   @shady-ismail-titan
+/SECURITY.md                    @shady-ismail-titan
+/SECURITY-INSIGHTS.yml          @shady-ismail-titan
+
+# Release scripts & CI workflows
+/scripts/                       @shady-ismail-titan
+/.github/workflows/             @shady-ismail-titan

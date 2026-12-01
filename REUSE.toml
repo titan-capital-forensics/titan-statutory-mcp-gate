@@ -16,6 +16,12 @@ path = [
     "pyproject.toml",
     "server.json",
     "skills/titan-statutory-gate/SKILL.md",
+    "scripts/verify-release.sh",
+    "docs/ARCHITECTURE_AND_SECURITY_ASSURANCE.md",
+    "MAINTAINERS.md",
+    "GOVERNANCE.md",
+    "CUSTODIAN.md",
+    ".github/CODEOWNERS",
 ]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 TITAN Capital Forensics LLC"
