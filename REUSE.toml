@@ -26,3 +26,14 @@ path = [
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2026 TITAN Capital Forensics LLC"
 SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = [
+    "flake.lock",
+    "COMPATIBILITY_MATRIX.md",
+    "packaging/**",
+    ".clusterfuzzlite/corpus/**",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 TITAN Capital Forensics LLC"
+SPDX-License-Identifier = "Apache-2.0"

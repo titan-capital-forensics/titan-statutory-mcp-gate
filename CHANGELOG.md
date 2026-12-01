@@ -4,6 +4,13 @@ All notable changes to **`titan-statutory-mcp-gate`** (`com.titancapitalforensic
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project strictly adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- Deterministic distro packaging recipes (`flake.nix`, `flake.lock`, `packaging/nixpkgs/package.nix`, `packaging/debian/`, `packaging/fedora/python-titan-statutory-mcp-gate.spec`, `packaging/homebrew/titan-statutory-mcp-gate.rb`, experimental `packaging/guix/guix.scm`) and `COMPATIBILITY_MATRIX.md`.
+- CI packaging verification workflow (`.github/workflows/packaging-matrix.yml`) verifying real Nix builds, Debian `.deb` (`lintian`), Fedora `.noarch.rpm` (`rpmlint`), Homebrew syntax, and Guix S-expressions.
+- Deterministic JSON-RPC ClusterFuzzLite seed corpus and gated `packaging/oss-fuzz/` readiness pack.
+
 ## [1.0.1] - 2026-11-27
 
 ### Added

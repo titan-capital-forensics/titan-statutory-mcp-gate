@@ -1,0 +1,13 @@
+# SPDX-FileCopyrightText: 2026 TITAN Capital Forensics LLC
+#
+# SPDX-License-Identifier: Apache-2.0
+
+homepage: "https://titancapitalforensics.com/"
+language: python
+primary_contact: "audit@titancapitalforensics.com"
+main_repo: "https://github.com/titan-capital-forensics/titan-statutory-mcp-gate.git"
+fuzzing_engines:
+  - libfuzzer
+sanitizers:
+  - address
+  - undefined

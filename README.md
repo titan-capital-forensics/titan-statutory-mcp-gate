@@ -124,3 +124,12 @@ slsa-verifier verify-artifact v1.0.1-source.tar.gz \
 ```
 
 - **UNESCO / Inria Software Heritage (`ISO/IEC 18670:2025`):** Permanent source archival queued (`Save Request #2712455` at `https://archive.softwareheritage.org/browse/origin/directory/?origin_url=https://github.com/titan-capital-forensics/titan-statutory-mcp-gate`)
+
+## Distro Packaging & Continuous Fuzzing
+
+Deterministic distro packaging recipes and verification workflows are maintained in-tree (`packaging-matrix.yml` and `cflite_batch.yml`):
+
+- **Nix Flake / Nixpkgs (RFC 166):** `flake.nix`, `flake.lock`, and `packaging/nixpkgs/package.nix`
+- **Debian 13 (Trixie) & Fedora 42 (RPM):** `packaging/debian/` and `packaging/fedora/python-titan-statutory-mcp-gate.spec`
+- **Homebrew & Experimental GNU Guix:** `packaging/homebrew/titan-statutory-mcp-gate.rb` and `packaging/guix/guix.scm`
+- **Continuous Fuzzing & OSS-Fuzz Readiness:** `.clusterfuzzlite/` and `packaging/oss-fuzz/` (see `COMPATIBILITY_MATRIX.md`)
