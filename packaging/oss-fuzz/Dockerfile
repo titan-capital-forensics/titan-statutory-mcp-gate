@@ -8,6 +8,6 @@ WORKDIR $SRC/titan-statutory-mcp-gate
 RUN pip3 install --require-hashes --no-deps --only-binary :all: -r .clusterfuzzlite/requirements-fuzz.txt \
   && groupadd -r fuzz && useradd -r -g fuzz fuzz \
   && mkdir -p "$OUT" "$WORK" \
-  && chown -R fuzz:fuzz "$SRC" "$OUT" "$WORK"
-COPY --chown=fuzz:fuzz build.sh $SRC/
+  && chown -R fuzz:fuzz "$OUT" "$WORK"
+COPY build.sh $SRC/
 USER fuzz
