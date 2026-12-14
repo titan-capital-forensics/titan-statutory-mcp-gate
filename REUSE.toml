@@ -32,6 +32,7 @@ SPDX-License-Identifier = "Apache-2.0"
 [[annotations]]
 path = [
     "flake.lock",
+    "uv.lock",
     "COMPATIBILITY_MATRIX.md",
     "packaging/**",
     ".clusterfuzzlite/corpus/**",
