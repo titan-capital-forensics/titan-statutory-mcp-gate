@@ -13,4 +13,4 @@ COPY src/ $SRC/titan-statutory-mcp-gate/src/
 COPY .clusterfuzzlite/fuzz_gate.py .clusterfuzzlite/build.sh $SRC/titan-statutory-mcp-gate/.clusterfuzzlite/
 COPY .clusterfuzzlite/corpus/ $SRC/titan-statutory-mcp-gate/.clusterfuzzlite/corpus/
 COPY .clusterfuzzlite/build.sh $SRC/
-USER fuzz
+# ClusterFuzzLite compile writes /usr/lib/libFuzzingEngine.a and requires root in this ephemeral builder image; fuzzers execute in base-runner.
